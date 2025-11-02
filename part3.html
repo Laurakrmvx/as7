@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Part 3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Assignment 7</div>
+      <nav>
+        <ul>
+          <li>
+            <a href="part1.html">Getting Started with jQuery</a>
+          </li>
+          <li><a href="part2.html">jQuery Effects</a></li>
+          <li>
+            <a href="part3.html" class="active">DOM Manipulation with jQuery</a>
+          </li>
+          <li>
+            <a href="part4.html">Animations</a>
+          </li>
+          <li><a href="part5.html">Mini Project</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div>
+      <h2>Task 5: Add & Remove List Items</h2>
+      <ul id="itemList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+      </ul>
+      <button id="addItemBtn">Add Item</button>
+      <button id="removeItemBtn">Remove Item</button>
+    </div>
+
+    <div>
+      <h2>Task 6: Modify Image and Link Attributes</h2>
+      <img
+        id="image"
+        src="https://i.pinimg.com/736x/38/20/35/3820353e0982d3558230aee9b10970ac.jpg"
+        alt="Placeholder Image"
+        style="width: 300px; margin-top: 20px"
+      />
+      <button id="changeImageBtn">Change Image</button>
+
+      <br /><br />
+
+      <a
+        id="myLink"
+        href="https://i.pinimg.com/736x/bc/0b/17/bc0b17cb05811b47a2c5034073773180.jpg"
+        target="_blank"
+        >Example</a
+      >
+      <button id="changeLinkBtn">Change Link</button>
+    </div>
+
+    <div>
+      <h2>Task 7: Form Interaction</h2>
+      <form id="userForm">
+        <input type="text" id="name" placeholder="Enter Name" />
+        <input type="email" id="email" placeholder="Enter Email" />
+      </form>
+      <h3>Your Input:</h3>
+      <p id="outputName">Name:</p>
+      <p id="outputEmail">Email:</p>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script3.js"></script>
+  </body>
+</html>
