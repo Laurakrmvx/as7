@@ -4,7 +4,6 @@ $(document).ready(function () {
       {
         width: "200px",
         height: "200px",
-        left: "300px",
       },
       1000
     );
@@ -14,22 +13,22 @@ $(document).ready(function () {
     $("#box")
       .animate(
         {
-          left: "300px",
+          left: "200px",
         },
-        1000
+        500
       )
       .animate(
         {
           top: "200px",
         },
-        1000
+        500
       )
       .animate(
         {
           width: "50px",
           height: "50px",
         },
-        1000
+        500
       )
       .animate(
         {
@@ -45,9 +44,9 @@ $(document).ready(function () {
   $("#combinedBtn").click(function () {
     $("#box").animate(
       {
-        opacity: 0.5,
+        opacity: 0.3,
         width: "300px",
-        left: "200px",
+        top: "200px",
       },
       1500
     );

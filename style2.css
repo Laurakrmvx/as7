@@ -56,9 +56,10 @@ h1 {
 #box {
   width: 100px;
   height: 100px;
-  background-color: blue;
+  background-color: rgb(241, 155, 184);
   margin: 0 auto;
   margin-top: 20px;
+  position: relative;
 }
 
 button {

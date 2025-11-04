@@ -10,15 +10,15 @@ $(document).ready(function () {
 
   // Task 3: Fade Methods
   $("#fadeInBtn").click(function () {
-    $("#fadeImage").fadeIn();
+    $("#Image").fadeIn();
   });
 
   $("#fadeOutBtn").click(function () {
-    $("#fadeImage").fadeOut();
+    $("#Image").fadeOut();
   });
 
   $("#fadeToggleBtn").click(function () {
-    $("#fadeImage").fadeToggle();
+    $("#Image").fadeToggle();
   });
 
   // Task 4: Slide Methods
